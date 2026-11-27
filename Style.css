@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    padding: 24px;
+    background: #eceff1;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #16181d;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+
+  /* Карточка */
+  .card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(20, 24, 40, 0.08);
+  }
+
+  /* Верхняя строка: иконка + статус */
+  .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .badge {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .badge::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 6px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  .active    { background: #e3f6ee; color: #0f7a55; }
+  .planned   { background: #eef0f3; color: #22262e; }
+  .backlog   { background: #fdeee6; color: #c2410c; }
+  .completed { background: #e6edfb; color: #1d3fa8; }
+
+  h3 {
+    margin: 16px 0 8px;
+    font-size: 18px;
+  }
+
+  .desc {
+    margin: 0 0 12px;
+    color: #6b7280;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .meta,
+  .date {
+    color: #6b7280;
+    font-size: 14px;
+  }
+
+  /* Дата + приоритет */
+  .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+  }
+
+  .priority {
+    font-weight: bold;
+    font-size: 14px;
+  }
+
+  /* Нижняя часть */
+  .bottom {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid #eceef1;
+    color: #6b7280;
+    font-size: 14px;
+  }
+
+  /* Кольцо прогресса */
+  .ring {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    margin-right: 6px;
+    vertical-align: middle;
+    border-radius: 50%;
+    background: conic-gradient(#d9442b 72%, #eceef1 0);
+  }
+
+  .avatar {
+    margin-left: auto;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #5b6b8c;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+  }
